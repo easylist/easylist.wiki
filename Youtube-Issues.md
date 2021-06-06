@@ -34,7 +34,7 @@ youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
-||www.youtube.com^$csp=worker-src 'none`
+||www.youtube.com^$csp=worker-src 'none'
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)
 youtube.com##+js(json-prune, 2.playerResponse.adPlacements)
 youtube.com##+js(json-prune, playerResponse.adPlacements)
@@ -49,7 +49,7 @@ youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
-||www.youtube.com^$csp=worker-src 'none`
+||www.youtube.com^$csp=worker-src 'none'
 youtube.com#$#json-prune '2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds'
 youtube.com#$#json-prune '2.playerResponse.adPlacements'
 youtube.com#$#json-prune 'playerResponse.adPlacements'
