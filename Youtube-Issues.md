@@ -1,0 +1,73 @@
+# Youtube issues
+
+* Ads (pre roll and mid roll)
+***
+
+**Chrome/Brave:**
+1. Clearing Cache, cookies, disable all extensions
+1. `chrome://net-internals/#dns` -> Clear host cache
+1. `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
+1. Clear all `chrome://settings/clearBrowserData`
+1. Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
+1. Reload Youtube, re-sign in (since clearing cookies)
+
+* Filter rules: (add to your chosen Browser or extension) 
+***
+
+**uBLock Origin:**
+1. `uBO menu` -> `Open Dashboard` -> `Filterlists`
+1. Click on `Purge` all cache, and then `Update now`
+1. Click on `My filterlists` Tab.
+1. Add the following filter rules into (one rule per line)
+
+`||music.youtube.com^$csp=worker-src 'none'`
+`||www.youtube.com^$csp=worker-src 'none`
+`youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)`
+`youtube.com##+js(json-prune, 2.playerResponse.adPlacements)`
+`youtube.com##+js(json-prune, playerResponse.adPlacements)`
+`youtube.com##+js(json-prune, playerResponse.playerAds)`
+`youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+
+**Brave:**
+1. Open `brave://adblock`
+1. Add the following rules into (one rule per line)
+
+`||music.youtube.com^$csp=worker-src 'none'`
+`||www.youtube.com^$csp=worker-src 'none`
+`youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)`
+`youtube.com##+js(json-prune, 2.playerResponse.adPlacements)`
+`youtube.com##+js(json-prune, playerResponse.adPlacements)`
+`youtube.com##+js(json-prune, playerResponse.playerAds)`
+`youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+
+**Adblock Plus:**
+1. `ABP menu` -> `Cog icon` -> `Advanced Tab`
+1. Click on Update `All Filters lists`
+1. Add the following filter rules into (one rule per line) `My filter list`:
+
+`||music.youtube.com^$csp=worker-src 'none'`
+`||www.youtube.com^$csp=worker-src 'none`
+`youtube.com#$#json-prune '2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds'`
+`youtube.com#$#json-prune '2.playerResponse.adPlacements'`
+`youtube.com#$#json-prune 'playerResponse.adPlacements'`
+`youtube.com#$#json-prune 'playerResponse.playerAds'`
+`youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements, null`
+
+
+# Comments not loading / Blank page
+***
+
+1. Chrome/Brave: Disable hardware acceleration via `chrome://settings/system` 
+1. Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
+1. Clearing Cache, cookies in `chrome://settings/clearBrowserData` or in Firefox `about:preferences#privacy` click `Clear history`.
+1. `chrome://net-internals/#dns` -> Clear host cache
+1. `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
+1. Reload youtube, and re-sign in (since the cookies were cleared)
+
+# Still having issues?
+***
+
+1. Start a clean browser profile, and reinstall adblock extension in the new profile (if applicable).
+1. Test without a VPN
+1. Disable all extensions, just in case its an extension causing the issue.
+1. Open any support tickets on https://forums.lanik.us/  (with the steps you have done, screenshot of the issue and any other issues)
