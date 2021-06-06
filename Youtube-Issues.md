@@ -76,4 +76,8 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 1. Start a clean browser profile, and reinstall adblock extension in the new profile (if applicable).
 1. Test without a VPN
 1. Disable all extensions, just in case its an extension causing the issue.
-1. Open any support tickets on https://forums.lanik.us/  (with the steps you have done, screenshot of the issue and any other directions followed)
+1. Open any support tickets on 
+  - https://forums.lanik.us/
+  - https://github.com/uBlockOrigin/uBlock-issues/issues
+  - https://community.brave.com/ 
+(with the steps you have done, screenshot of the issue and any other directions followed)
