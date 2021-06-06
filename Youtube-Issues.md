@@ -80,4 +80,5 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
   - https://forums.lanik.us/
   - https://github.com/uBlockOrigin/uBlock-issues/issues
   - https://community.brave.com/ 
-(with the steps you have done, screenshot of the issue and any other directions followed)
+
+(with the steps you have done, screenshot of the issue and any other directions followed, which extensions installed)
