@@ -4,10 +4,10 @@
 ***
 
 **Chrome/Brave:**
-1. Clearing Cache, cookies, disable all extensions
-1. `chrome://net-internals/#dns` -> Clear host cache
-1. `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
-1. Clear all `chrome://settings/clearBrowserData`
+1. Chrome/Brave: Clearing Cache, cookies in `chrome://settings/clearBrowserData`
+   - In Firefox: `about:preferences#privacy` click `Clear history`.
+1. Chrome/Brave:  `chrome://net-internals/#dns` -> Clear host cache
+1. Chrome/Brave: `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
 1. Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
 1. Reload Youtube, re-sign in (since clearing cookies)
 
