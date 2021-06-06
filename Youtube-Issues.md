@@ -61,9 +61,10 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 # Comments not loading / Blank page
 ***
 
-1. Chrome/Brave: Disable hardware acceleration via `chrome://settings/system` 
-1. Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
-1. Clearing Cache, cookies in `chrome://settings/clearBrowserData` or in Firefox `about:preferences#privacy` click `Clear history`.
+1. Chrome/Brave: Try disabling hardware acceleration via `chrome://settings/system` 
+   - In Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
+1. Clearing Cache, cookies in `chrome://settings/clearBrowserData` 
+   - In Firefox: `about:preferences#privacy` click `Clear history`.
 1. `chrome://net-internals/#dns` -> Clear host cache
 1. `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
 1. Close all Browser windows, and restart Browser.
