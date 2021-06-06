@@ -13,10 +13,10 @@
 
 
 **uBLock Origin:**
-1. `uBO menu` -> `Open Dashboard` -> `Filterlists`
-1. Click on `Purge` all cache, and then `Update now`
+1. `uBO menu` -> `Open Dashboard` -> `Filterlists`.
+1. Click on `Purge` all cache, and then `Update now`.
 1. Click on `My filterlists` Tab.
-1. Add the following filter rules into (one rule per line)
+1. Add the following filter rules (one rule per line).
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
@@ -30,7 +30,7 @@ youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
 
 **Brave:**
 1. Open `brave://adblock`
-1. Add the following rules into (one rule per line)
+1. Add the following rules (one rule per line).
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
@@ -43,8 +43,8 @@ youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
 ```
 
 **Adblock Plus:**
-1. `ABP menu` -> `Cog icon` -> `Advanced Tab`
-1. Click on Update `All Filters lists`
+1. `ABP menu` -> `Cog icon` -> `Advanced Tab`.
+1. Click on Update `All Filters lists`.
 1. Add the following filter rules into (one rule per line) `My filter list`:
 
 ```
