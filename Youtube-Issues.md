@@ -63,10 +63,10 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 
 1. Chrome/Brave: Try disabling hardware acceleration via `chrome://settings/system` 
    - In Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
-1. Clearing Cache, cookies in `chrome://settings/clearBrowserData` 
+1. Chrome/Brave: Clearing Cache, cookies in `chrome://settings/clearBrowserData` 
    - In Firefox: `about:preferences#privacy` click `Clear history`.
-1. `chrome://net-internals/#dns` -> Clear host cache
-1. `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
+1. Chrome/Brave: `chrome://net-internals/#dns` -> Clear host cache
+1. Chrome/Brave: `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
 1. Close all Browser windows, and restart Browser.
 1. Open youtube, and re-sign in (since the cookies were cleared).
 
