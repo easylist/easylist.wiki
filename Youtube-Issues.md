@@ -18,6 +18,7 @@
 1. Click on `Purge` all cache, and then `Update now`.
 1. Click on `My filterlists` Tab.
 1. Add the following filter rules (one rule per line).
+   - Or alternatively just add Fanboy Annoyances filter List, which has these rules.
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
@@ -32,6 +33,7 @@ youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
 **Brave:**
 1. Open `brave://adblock`
 1. Add the following rules (one rule per line).
+   - Or alternatively just add Fanboy Annoyances filter List via `brave://adblock`, which has these rules.
 
 ```
 ||music.youtube.com^$csp=worker-src 'none'
