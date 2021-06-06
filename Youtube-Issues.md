@@ -11,8 +11,6 @@
 1. Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
 1. Reload Youtube, re-sign in (since clearing cookies)
 
-* Filter rules: (add to your chosen Browser or extension) 
-***
 
 **uBLock Origin:**
 1. `uBO menu` -> `Open Dashboard` -> `Filterlists`
@@ -20,38 +18,44 @@
 1. Click on `My filterlists` Tab.
 1. Add the following filter rules into (one rule per line)
 
-`||music.youtube.com^$csp=worker-src 'none'`
-`||www.youtube.com^$csp=worker-src 'none`
-`youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)`
-`youtube.com##+js(json-prune, 2.playerResponse.adPlacements)`
-`youtube.com##+js(json-prune, playerResponse.adPlacements)`
-`youtube.com##+js(json-prune, playerResponse.playerAds)`
-`youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+```
+||music.youtube.com^$csp=worker-src 'none'
+||www.youtube.com^$csp=worker-src 'none'
+youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)
+youtube.com##+js(json-prune, 2.playerResponse.adPlacements)
+youtube.com##+js(json-prune, playerResponse.adPlacements)
+youtube.com##+js(json-prune, playerResponse.playerAds)
+youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
+```
 
 **Brave:**
 1. Open `brave://adblock`
 1. Add the following rules into (one rule per line)
 
-`||music.youtube.com^$csp=worker-src 'none'`
-`||www.youtube.com^$csp=worker-src 'none`
-`youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)`
-`youtube.com##+js(json-prune, 2.playerResponse.adPlacements)`
-`youtube.com##+js(json-prune, playerResponse.adPlacements)`
-`youtube.com##+js(json-prune, playerResponse.playerAds)`
-`youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)`
+```
+||music.youtube.com^$csp=worker-src 'none'
+||www.youtube.com^$csp=worker-src 'none`
+youtube.com##+js(json-prune, 2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds)
+youtube.com##+js(json-prune, 2.playerResponse.adPlacements)
+youtube.com##+js(json-prune, playerResponse.adPlacements)
+youtube.com##+js(json-prune, playerResponse.playerAds)
+youtube.com##+js(set, ytInitialPlayerResponse.adPlacements, null)
+```
 
 **Adblock Plus:**
 1. `ABP menu` -> `Cog icon` -> `Advanced Tab`
 1. Click on Update `All Filters lists`
 1. Add the following filter rules into (one rule per line) `My filter list`:
 
-`||music.youtube.com^$csp=worker-src 'none'`
-`||www.youtube.com^$csp=worker-src 'none`
-`youtube.com#$#json-prune '2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds'`
-`youtube.com#$#json-prune '2.playerResponse.adPlacements'`
-`youtube.com#$#json-prune 'playerResponse.adPlacements'`
-`youtube.com#$#json-prune 'playerResponse.playerAds'`
-`youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements, null`
+```
+||music.youtube.com^$csp=worker-src 'none'
+||www.youtube.com^$csp=worker-src 'none`
+youtube.com#$#json-prune '2.playerResponse.adPlacements playerResponse.adPlacements playerResponse.playerAds adPlacements playerAds'
+youtube.com#$#json-prune '2.playerResponse.adPlacements'
+youtube.com#$#json-prune 'playerResponse.adPlacements'
+youtube.com#$#json-prune 'playerResponse.playerAds'
+youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
+```
 
 
 # Comments not loading / Blank page
