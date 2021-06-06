@@ -10,6 +10,7 @@
 1. **Chrome/Brave:** `chrome://net-internals/#sockets` -> Select Close idle sockets, and click Flush socket pools
 1. Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
 1. Refresh the Youtube website, and re-login (since clearing cookies)
+1. Hopefully the youtube ads are gone 
 
 
 **uBLock Origin:**
