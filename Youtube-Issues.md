@@ -58,6 +58,9 @@ youtube.com#$#json-prune 'playerResponse.playerAds'
 youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 ```
 
+**Brave Android:**
+1. Clearing the cache via `Settings` ->` Privacy and security` and `Clear browser data`.
+
 
 # Comments not loading / Blank page
 ***
