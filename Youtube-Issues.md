@@ -65,8 +65,6 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 # Comments not loading / Blank page
 ***
 
-1. **Chrome/Brave:** Try disabling hardware acceleration via `chrome://settings/system` 
-   - In Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
 1. **Chrome/Brave:** Clearing Cache, cookies in `chrome://settings/clearBrowserData` 
    - In Firefox: `about:preferences#privacy` click `Clear history`.
 1. **Chrome/Brave:** `chrome://net-internals/#dns` -> Clear host cache
@@ -78,7 +76,9 @@ youtube.com#$#override-property-read ytInitialPlayerResponse.adPlacements null
 ***
 
 1. Start a clean browser profile, and reinstall adblock extension in the new profile (if applicable).
-1. Test without a VPN
+1. Test with/without a VPN
+1. **Chrome/Brave:** Try disabling hardware acceleration via `chrome://settings/system` 
+   - In Firefox: `Menu, Options, General. Untick Performance and Untick hardware acceleration`
 1. Disable all extensions, just in case its an extension causing the issue.
 1. Open any support tickets on 
   - https://forums.lanik.us/
