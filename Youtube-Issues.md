@@ -13,7 +13,6 @@
 
 
 **uBLock Origin:**
-1. Ensure `"Suspend network activity until all filter lists are loaded"` is unchecked.
 1. `uBO menu` -> `Open Dashboard` -> `Filterlists`.
 1. Click on `Purge` all cache, and then `Update now`.
 1. Click on `My filterlists` Tab.
