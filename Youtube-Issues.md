@@ -9,10 +9,11 @@
 1. **Chrome/Brave:** `chrome://settings/onStartup` -> Open New Tab on startup (to prevent loading caching on startup)
 1. Add the filter rules from below into your Browser/extension. (See the headings, uBlock Origin, Brave and Adblock Plus)
 1. Refresh the Youtube website, and re-login (since clearing cookies)
-1. Hopefully the youtube ads are gone 
+1. Once these are done ^. Hopefully the youtube ads are gone 
 
 
 **uBLock Origin:**
+1. Ensure `"Suspend network activity until all filter lists are loaded"` is unchecked.
 1. `uBO menu` -> `Open Dashboard` -> `Filterlists`.
 1. Click on `Purge` all cache, and then `Update now`.
 1. Click on `My filterlists` Tab.
